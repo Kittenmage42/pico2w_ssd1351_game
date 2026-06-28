@@ -57,10 +57,10 @@ RM = /opt/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/oswin/pico/projects/pico2w_SSD1351_libtest
+CMAKE_SOURCE_DIR = /Users/oswin/pico/projects/pico2w_ssd1351_game
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/oswin/pico/projects/pico2w_SSD1351_libtest/build
+CMAKE_BINARY_DIR = /Users/oswin/pico/projects/pico2w_ssd1351_game/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oswin/pico/projects/pico2w_SSD1351_libtest/build/CMakeFiles /Users/oswin/pico/projects/pico2w_SSD1351_libtest/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oswin/pico/projects/pico2w_ssd1351_game/build/CMakeFiles /Users/oswin/pico/projects/pico2w_ssd1351_game/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oswin/pico/projects/pico2w_SSD1351_libtest/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/oswin/pico/projects/pico2w_ssd1351_game/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -117,17 +117,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named pico2w_ssd1351_libtest
+# Target rules for targets named pico2w_ssd1351_game
 
 # Build rule for target.
-pico2w_ssd1351_libtest: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico2w_ssd1351_libtest
-.PHONY : pico2w_ssd1351_libtest
+pico2w_ssd1351_game: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico2w_ssd1351_game
+.PHONY : pico2w_ssd1351_game
 
 # fast build rule for target.
-pico2w_ssd1351_libtest/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/build
-.PHONY : pico2w_ssd1351_libtest/fast
+pico2w_ssd1351_game/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/build
+.PHONY : pico2w_ssd1351_game/fast
 
 #=============================================================================
 # Target rules for targets named bs2_default
@@ -238,7 +238,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.o
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.i: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.i
@@ -246,7 +246,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.i
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.s: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.s
@@ -254,7 +254,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.s
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.o: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.o
@@ -262,7 +262,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.o: Users/oswin/pico/pico
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.o
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.i: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.i
@@ -270,7 +270,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.i: Users/oswin/pico/pico
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.i
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.s: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.s
@@ -278,7 +278,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.s: Users/oswin/pico/pico
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.s
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.o: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.o
@@ -286,7 +286,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.o
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.i: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.i
@@ -294,7 +294,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.i
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.s: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.s
@@ -302,7 +302,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.s
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.o: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.o
@@ -310,7 +310,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.o: Users/oswin/pico/p
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.o
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.i: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.i
@@ -318,7 +318,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.i: Users/oswin/pico/p
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.i
 
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.s: Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s
@@ -326,7 +326,7 @@ Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.s: Users/oswin/pico/p
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
@@ -334,7 +334,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.o: Users/oswi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
@@ -342,7 +342,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.i: Users/oswi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
@@ -350,7 +350,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.s: Users/oswi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
@@ -358,7 +358,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.o: Users/oswin/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
@@ -366,7 +366,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.i: Users/oswin/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
@@ -374,7 +374,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.s: Users/oswin/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
@@ -382,7 +382,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.o: Users/oswin/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
@@ -390,7 +390,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.i: Users/oswin/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
@@ -398,7 +398,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.s: Users/oswin/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
@@ -406,7 +406,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.o: Users/oswin
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
@@ -414,7 +414,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.i: Users/oswin
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
@@ -422,7 +422,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.s: Users/oswin
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
@@ -430,7 +430,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.o: Users/oswin/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
@@ -438,7 +438,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.i: Users/oswin/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
@@ -446,7 +446,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.s: Users/oswin/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
@@ -454,7 +454,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.o: Users/oswin/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
@@ -462,7 +462,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.i: Users/oswin/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
@@ -470,7 +470,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.s: Users/oswin/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
@@ -478,7 +478,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.o: Users/oswin/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
@@ -486,7 +486,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.i: Users/oswin/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
@@ -494,7 +494,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.s: Users/oswin/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
@@ -502,7 +502,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
@@ -510,7 +510,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.i: Users/os
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
@@ -518,7 +518,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.s: Users/os
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
@@ -526,7 +526,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.o: Users/oswin/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
@@ -534,7 +534,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.i: Users/oswin/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
@@ -542,7 +542,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.s: Users/oswin/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
@@ -550,7 +550,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
@@ -558,7 +558,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.i: Users/os
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
@@ -566,7 +566,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.s: Users/os
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
@@ -574,7 +574,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
@@ -582,7 +582,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.i: Users/os
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
@@ -590,7 +590,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.s: Users/os
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
@@ -598,7 +598,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.o: Users/oswi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
@@ -606,7 +606,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.i: Users/oswi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
@@ -614,7 +614,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.s: Users/oswi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
@@ -622,7 +622,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.o: Users/oswin/pico/p
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
@@ -630,7 +630,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.i: Users/oswin/pico/p
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
@@ -638,7 +638,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.s: Users/oswin/pico/p
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
@@ -646,7 +646,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.o: Users/oswin/pico/pico-s
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
@@ -654,7 +654,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.i: Users/oswin/pico/pico-s
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
@@ -662,7 +662,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.s: Users/oswin/pico/pico-s
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
@@ -670,7 +670,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.o: Users/oswin/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
@@ -678,7 +678,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.i: Users/oswin/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
@@ -686,7 +686,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.s: Users/oswin/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
@@ -694,7 +694,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
@@ -702,7 +702,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
@@ -710,7 +710,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
@@ -718,7 +718,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
@@ -726,7 +726,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
@@ -734,7 +734,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.o: Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
@@ -742,7 +742,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.o: Users/oswin/pico/pico-sdk/lib/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.i: Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
@@ -750,7 +750,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.i: Users/oswin/pico/pico-sdk/lib/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
 
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.s: Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
@@ -758,7 +758,7 @@ Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.s: Users/oswin/pico/pico-sdk/lib/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
 .PHONY : Users/oswin/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
 
 Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.o: Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.o
@@ -766,7 +766,7 @@ Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.o
 
 Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.i: Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.i
@@ -774,7 +774,7 @@ Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.i
 
 Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.s: Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.s
@@ -782,7 +782,7 @@ Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/hardware_claim/claim.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.o: Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
@@ -790,7 +790,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.o: Users/oswin/p
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.i: Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
@@ -798,7 +798,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.i: Users/oswin/p
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.s: Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
@@ -806,7 +806,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.s: Users/oswin/p
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.o: Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
@@ -814,7 +814,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.o: Users/oswin/pico/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.i: Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
@@ -822,7 +822,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.i: Users/oswin/pico/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.s: Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
@@ -830,7 +830,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.s: Users/oswin/pico/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.o: Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.o
@@ -838,7 +838,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.o: Users/oswin/pico/pico-sd
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.i: Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.i
@@ -846,7 +846,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.i: Users/oswin/pico/pico-sd
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.s: Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.s
@@ -854,7 +854,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.s: Users/oswin/pico/pico-sd
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/mutex.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.o: Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.o
@@ -862,7 +862,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.o: Users/oswin/pico/pico-sdk/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.i: Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.i
@@ -870,7 +870,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.i: Users/oswin/pico/pico-sdk/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.s: Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.s
@@ -878,7 +878,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.s: Users/oswin/pico/pico-sdk/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_sync/sem.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_time/time.o: Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.o
@@ -886,7 +886,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_time/time.o: Users/oswin/pico/pico-sdk
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_time/time.i: Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.i
@@ -894,7 +894,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_time/time.i: Users/oswin/pico/pico-sdk
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_time/time.s: Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.s
@@ -902,7 +902,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_time/time.s: Users/oswin/pico/pico-sdk
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.o: Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
@@ -910,7 +910,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.o: Users/oswin/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.i: Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
@@ -918,7 +918,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.i: Users/oswin/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.s: Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
@@ -926,7 +926,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.s: Users/oswin/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.o: Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.o
@@ -934,7 +934,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.o: Users/oswin/pico/pico
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.i: Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.i
@@ -942,7 +942,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.i: Users/oswin/pico/pico
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.s: Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.s
@@ -950,7 +950,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.s: Users/oswin/pico/pico
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.o: Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.o
@@ -958,7 +958,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.o: Users/oswin/pico/pico-sd
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.i: Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.i
@@ -966,7 +966,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.i: Users/oswin/pico/pico-sd
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.s: Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.s
@@ -974,7 +974,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.s: Users/oswin/pico/pico-sd
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.s
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/queue.o: Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.o
@@ -982,7 +982,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/queue.o: Users/oswin/pico/pico-sd
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.o
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/queue.i: Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.i
@@ -990,7 +990,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/queue.i: Users/oswin/pico/pico-sd
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.i
 
 Users/oswin/pico/pico-sdk/src/common/pico_util/queue.s: Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.s
@@ -998,7 +998,7 @@ Users/oswin/pico/pico-sdk/src/common/pico_util/queue.s: Users/oswin/pico/pico-sd
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.o: Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.o
@@ -1006,7 +1006,7 @@ Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.i: Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.i
@@ -1014,7 +1014,7 @@ Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.s: Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.s
@@ -1022,7 +1022,7 @@ Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
@@ -1030,7 +1030,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.o: Users/o
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
@@ -1038,7 +1038,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.i: Users/o
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
@@ -1046,7 +1046,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.s: Users/o
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
@@ -1054,7 +1054,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.o: Users/oswin/p
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
@@ -1062,7 +1062,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.i: Users/oswin/p
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
@@ -1070,7 +1070,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.s: Users/oswin/p
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
@@ -1078,7 +1078,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.o: Users/oswin
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
@@ -1086,7 +1086,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.i: Users/oswin
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
@@ -1094,7 +1094,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.s: Users/oswin
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
@@ -1102,7 +1102,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
@@ -1110,7 +1110,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
@@ -1118,7 +1118,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.o
@@ -1126,7 +1126,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.o: Users/o
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i
@@ -1134,7 +1134,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.i: Users/o
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s
@@ -1142,7 +1142,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.s: Users/o
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_exception/exception.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
@@ -1150,7 +1150,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.o: Users/oswin/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
@@ -1158,7 +1158,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.i: Users/oswin/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
@@ -1166,7 +1166,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.s: Users/oswin/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
@@ -1174,7 +1174,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
@@ -1182,7 +1182,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
@@ -1190,7 +1190,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
@@ -1198,7 +1198,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
@@ -1206,7 +1206,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
@@ -1214,7 +1214,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
@@ -1222,7 +1222,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.o: Users
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.o
@@ -1230,7 +1230,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.i
@@ -1238,7 +1238,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.s
@@ -1246,7 +1246,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pio/pio.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
@@ -1254,7 +1254,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
@@ -1262,7 +1262,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
@@ -1270,7 +1270,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.o
@@ -1278,7 +1278,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.i
@@ -1286,7 +1286,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.s
@@ -1294,7 +1294,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/spi.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
@@ -1302,7 +1302,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
@@ -1310,7 +1310,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
@@ -1318,7 +1318,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
@@ -1326,7 +1326,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
@@ -1334,7 +1334,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
@@ -1342,7 +1342,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
@@ -1350,7 +1350,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.o: Users/oswin/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
@@ -1358,7 +1358,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.i: Users/oswin/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
@@ -1366,7 +1366,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.s: Users/oswin/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
@@ -1374,7 +1374,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.o: Users/oswin/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
@@ -1382,7 +1382,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.i: Users/oswin/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
@@ -1390,7 +1390,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.s: Users/oswin/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
@@ -1398,7 +1398,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
@@ -1406,7 +1406,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
@@ -1414,7 +1414,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
@@ -1422,7 +1422,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
@@ -1430,7 +1430,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
@@ -1438,7 +1438,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
@@ -1446,7 +1446,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.o: Users/osw
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
@@ -1454,7 +1454,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.i: Users/osw
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
@@ -1462,7 +1462,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.s: Users/osw
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
@@ -1470,7 +1470,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.o: Users/o
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
@@ -1478,7 +1478,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.i: Users/o
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
@@ -1486,7 +1486,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.s: Users/o
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.o: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
@@ -1494,7 +1494,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.i: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
@@ -1502,7 +1502,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.s: Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
@@ -1510,7 +1510,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.o
@@ -1518,7 +1518,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.o
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i
@@ -1526,7 +1526,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.i
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s
@@ -1534,7 +1534,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.s
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.o
@@ -1542,7 +1542,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_thread
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.i
@@ -1550,7 +1550,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_thread
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.s
@@ -1558,7 +1558,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_thread
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
@@ -1566,7 +1566,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
@@ -1574,7 +1574,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
@@ -1582,7 +1582,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
@@ -1590,7 +1590,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.o: Users/osw
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
@@ -1598,7 +1598,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.o: Users/oswin/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
@@ -1606,7 +1606,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.i: Users/oswin/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
@@ -1614,7 +1614,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.s: Users/oswin/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
@@ -1622,7 +1622,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.o: Users/oswi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
@@ -1630,7 +1630,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.i: Users/oswi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
@@ -1638,7 +1638,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.s: Users/oswi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
@@ -1646,7 +1646,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.o:
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
@@ -1654,7 +1654,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.i:
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
@@ -1662,7 +1662,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.s:
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
@@ -1670,7 +1670,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.o: Users/oswin/pico/pico
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
@@ -1678,7 +1678,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
@@ -1686,7 +1686,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.i: Users/os
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
@@ -1694,7 +1694,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.s: Users/os
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.o
@@ -1702,7 +1702,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.o: Users/osw
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i
@@ -1710,7 +1710,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.i: Users/osw
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s
@@ -1718,7 +1718,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.s: Users/osw
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.o
@@ -1726,7 +1726,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.o: 
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i
@@ -1734,7 +1734,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.i: 
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s
@@ -1742,7 +1742,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.s: 
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.o
@@ -1750,7 +1750,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.o: User
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i
@@ -1758,7 +1758,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.i: User
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s
@@ -1766,7 +1766,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.s: User
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.o
@@ -1774,7 +1774,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_b
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i
@@ -1782,7 +1782,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_b
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s
@@ -1790,7 +1790,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_b
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.o
@@ -1798,7 +1798,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.i
@@ -1806,7 +1806,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.s
@@ -1814,7 +1814,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.o
@@ -1822,7 +1822,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.i
@@ -1830,7 +1830,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.s
@@ -1838,7 +1838,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.o
@@ -1846,7 +1846,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.o: 
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.i
@@ -1854,7 +1854,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.i: 
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.s
@@ -1862,7 +1862,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.s: 
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.o
@@ -1870,7 +1870,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.o: Users
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.i
@@ -1878,7 +1878,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.i: Users
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.s
@@ -1886,7 +1886,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.s: Users
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
@@ -1894,7 +1894,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.o: Users/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
@@ -1902,7 +1902,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.i: Users/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
@@ -1910,7 +1910,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.s: Users/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
@@ -1918,7 +1918,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.o: Users/o
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
@@ -1926,7 +1926,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
@@ -1934,7 +1934,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.o: Users/osw
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
@@ -1942,7 +1942,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.o: Users/oswin/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
@@ -1950,7 +1950,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.i: Users/oswin/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
@@ -1958,7 +1958,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.s: Users/oswin/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
@@ -1966,7 +1966,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.o: Users/osw
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
@@ -1974,7 +1974,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
@@ -1982,7 +1982,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
@@ -1990,7 +1990,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
@@ -1998,7 +1998,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
@@ -2006,7 +2006,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
@@ -2014,7 +2014,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
@@ -2022,7 +2022,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
@@ -2030,7 +2030,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
@@ -2038,7 +2038,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.o: Users/oswin/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
@@ -2046,7 +2046,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.i: Users/oswin/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
@@ -2054,7 +2054,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.s: Users/oswin/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
@@ -2062,7 +2062,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.o: Users/o
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
@@ -2070,7 +2070,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
@@ -2078,7 +2078,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
@@ -2086,7 +2086,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
@@ -2094,7 +2094,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.o: Users/os
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
@@ -2102,7 +2102,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.i: Users/os
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
@@ -2110,7 +2110,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.s: Users/os
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
@@ -2118,7 +2118,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.o: Users/oswi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
@@ -2126,7 +2126,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.i: Users/oswi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
@@ -2134,7 +2134,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.s: Users/oswi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
@@ -2142,7 +2142,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
@@ -2150,7 +2150,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
@@ -2158,7 +2158,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
@@ -2166,7 +2166,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.o: Users/oswin/pic
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
@@ -2174,7 +2174,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.i: Users/oswin/pic
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
@@ -2182,7 +2182,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.s: Users/oswin/pic
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
@@ -2190,7 +2190,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.o: Users
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
@@ -2198,7 +2198,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.i: Users
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
@@ -2206,7 +2206,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.s: Users
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
@@ -2214,7 +2214,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.o
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
@@ -2222,7 +2222,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.i
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
@@ -2230,7 +2230,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.s
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
@@ -2238,7 +2238,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_gu
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
@@ -2246,7 +2246,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_gu
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
@@ -2254,7 +2254,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_gu
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
@@ -2262,7 +2262,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_bina
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
@@ -2270,7 +2270,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_bina
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
@@ -2278,7 +2278,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_bina
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
@@ -2286,7 +2286,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.o: Users/oswin/pico/pi
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
@@ -2294,7 +2294,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.i: Users/oswin/pico/pi
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
@@ -2302,7 +2302,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.s: Users/oswin/pico/pi
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o
@@ -2310,7 +2310,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.o: Users
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
@@ -2318,7 +2318,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.i: Users
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
@@ -2326,7 +2326,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.s: Users
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o
@@ -2334,7 +2334,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.o: Users/oswin
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
@@ -2342,7 +2342,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.i: Users/oswin
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
@@ -2350,7 +2350,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.s: Users/oswin
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o
@@ -2358,7 +2358,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.o:
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
@@ -2366,7 +2366,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.i:
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
@@ -2374,7 +2374,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.s:
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
@@ -2382,7 +2382,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.o: Users/oswin/pico/
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
@@ -2390,7 +2390,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.i: Users/oswin/pico/
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
@@ -2398,7 +2398,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.s: Users/oswin/pico/
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.o: Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
@@ -2406,7 +2406,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.o: Users/oswin
 
 # target to build an object file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.i: Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
@@ -2414,7 +2414,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.i: Users/oswin
 
 # target to preprocess a source file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
 
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.s: Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
@@ -2422,7 +2422,7 @@ Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.s: Users/oswin
 
 # target to generate assembly for a file
 Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
 .PHONY : Users/oswin/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
 
 src/main.o: src/main.cpp.o
@@ -2430,7 +2430,7 @@ src/main.o: src/main.cpp.o
 
 # target to build an object file
 src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/src/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/src/main.cpp.o
 .PHONY : src/main.cpp.o
 
 src/main.i: src/main.cpp.i
@@ -2438,7 +2438,7 @@ src/main.i: src/main.cpp.i
 
 # target to preprocess a source file
 src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/src/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/src/main.cpp.i
 .PHONY : src/main.cpp.i
 
 src/main.s: src/main.cpp.s
@@ -2446,7 +2446,7 @@ src/main.s: src/main.cpp.s
 
 # target to generate assembly for a file
 src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_libtest.dir/build.make CMakeFiles/pico2w_ssd1351_libtest.dir/src/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pico2w_ssd1351_game.dir/build.make CMakeFiles/pico2w_ssd1351_game.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
 # Help Target
@@ -2463,7 +2463,7 @@ help:
 	@echo "... pioasmBuild"
 	@echo "... bs2_default"
 	@echo "... bs2_default_library"
-	@echo "... pico2w_ssd1351_libtest"
+	@echo "... pico2w_ssd1351_game"
 	@echo "... picomaplib"
 	@echo "... ssd1351"
 	@echo "... Users/oswin/pico/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.o"

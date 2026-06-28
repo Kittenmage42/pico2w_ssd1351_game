@@ -134,14 +134,14 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/Users/oswin/pico/pico-sdk/src/rp2_common/tinyusb/CMakeLists.txt"
   "/Users/oswin/pico/pico-sdk/tools/CMakeLists.txt"
   "/Users/oswin/pico/pico-sdk/tools/Findpioasm.cmake"
-  "/Users/oswin/pico/projects/pico2w_SSD1351_libtest/CMakeLists.txt"
+  "/Users/oswin/pico/projects/pico2w_ssd1351_game/CMakeLists.txt"
   "CMakeFiles/3.31.10/CMakeASMCompiler.cmake"
   "CMakeFiles/3.31.10/CMakeCCompiler.cmake"
   "CMakeFiles/3.31.10/CMakeCXXCompiler.cmake"
   "CMakeFiles/3.31.10/CMakeSystem.cmake"
   "pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/tmp/pioasmBuild-mkdirs.cmake"
-  "/Users/oswin/pico/projects/pico2w_SSD1351_libtest/lib/picomaplib/CMakeLists.txt"
-  "/Users/oswin/pico/projects/pico2w_SSD1351_libtest/lib/ssd1351/CMakeLists.txt"
+  "/Users/oswin/pico/projects/pico2w_ssd1351_game/lib/picomaplib/CMakeLists.txt"
+  "/Users/oswin/pico/projects/pico2w_ssd1351_game/lib/ssd1351/CMakeLists.txt"
   "/opt/local/share/cmake-3.31/Modules/CMakeASMCompiler.cmake.in"
   "/opt/local/share/cmake-3.31/Modules/CMakeASMInformation.cmake"
   "/opt/local/share/cmake-3.31/Modules/CMakeCCompiler.cmake.in"
@@ -401,7 +401,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/pico2w_ssd1351_libtest.dir/DependInfo.cmake"
+  "CMakeFiles/pico2w_ssd1351_game.dir/DependInfo.cmake"
   "pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default.dir/DependInfo.cmake"
   "pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_bin.dir/DependInfo.cmake"
   "pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_library.dir/DependInfo.cmake"
